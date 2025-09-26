@@ -44,40 +44,13 @@ streamlit run Home.py
 3. **Chat with your Data** - Multi-format document processing (PDF, MD, HTML) with agentic RAG
 4. **MCP Prompt Optimizer** - Feedback-driven prompt optimization using LangMem with persistent storage
 
-### Key Technologies
-- **Conversation Memory**: LangGraph state management
-- **Web Intelligence**: Tavily search integration
-- **Document Processing**: FAISS vector storage with multi-format support
-- **Protocol Integration**: Model Context Protocol server architecture
-- **Optimization**: LangMem-powered prompt enhancement
-- **Interface**: Modular Streamlit components
-
-## 🛠️ Technology Stack
-
-- **Frontend**: Streamlit with custom component library
-- **AI/ML**: OpenAI GPT-4, LangChain orchestration, LangGraph workflows
-- **Search**: Tavily API for real-time information retrieval
-- **Document Processing**: FAISS vectorstore, multi-format parsing (PDF, MD, HTML)
-- **Optimization**: LangMem adaptive prompt tuning
-- **Protocols**: Model Context Protocol (MCP) with FastMCP framework
-- **Architecture**: Service-oriented design with clean abstractions
-
-## 📚 Documentation
-
-### Operations
-- **[User Guides](User_Guide/)** - Application operation procedures
-- **[Deployment Guide](project_code/README.md)** - System setup instructions
-
-### Development
-- **[Implementation Guides](Exercises/)** - Component development workflows
-- **[Architecture Overview](docs/Code_Architecture.md)** - System design specifications
 
 ## Deployment
 
 1. **System Setup**
    ```bash
    git clone <repository>
-   cd project_code/
+   cd llmbootcamp-project_code/
    pip install -r requirements.txt
    ```
 
