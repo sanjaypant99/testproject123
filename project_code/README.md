@@ -50,7 +50,7 @@ streamlit run Home.py
 1. **System Setup**
    ```bash
    git clone <repository>
-   cd llmbootcamp-project_code/
+   cd llmbootcamp-project/project_code/
    pip install -r requirements.txt
    ```
 
