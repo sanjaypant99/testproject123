@@ -1,4 +1,4 @@
-# Exercise 4: MCP Prompt Optimizer
+# Exercise 4: MCP Prompt Optimizer (For Local Exercise)
 
 Add feedback collection to the MCP Agent page and implement prompt optimization based on user responses.
 
