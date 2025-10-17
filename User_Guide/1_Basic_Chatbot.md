@@ -1,4 +1,4 @@
-# Basic Chatbot User Guide
+# Basic Chatbot User Guide Updated
 
 ## What to Check
 - [ ] Page loads with clean dark theme styling
